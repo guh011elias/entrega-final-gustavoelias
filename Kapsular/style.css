@@ -1,0 +1,654 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100vw;
+    height: 100vh;
+    background-color: #F0F6FC;
+    font-family: 'DM Sans', sans-serif;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ======================================
+   TELA 1: INDEX 
+   ====================================== */
+.pagina-wel {
+    overflow: hidden;
+    position: relative;
+}
+
+.pagina-wel .header-wel {
+    width: 100%;
+    padding: 40px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 10;
+}
+
+.pagina-wel .header-wel h1 {
+    font-family: 'Crimson Text', serif;
+    font-size: 32px;
+    font-weight: normal;
+    color: #161B22;
+}
+
+.pagina-wel .btn-login-header {
+    background-color: #38BDF8;
+    color: #F0F6FC;
+    padding: 10px 30px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.pagina-wel .container-wel {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    padding-left: 8%;
+    position: relative;
+}
+
+.pagina-wel .conteudo-wel {
+    max-width: 450px;
+    z-index: 5;
+}
+
+.pagina-wel .letra-a {
+    font-family: 'Crimson Text', serif;
+    font-size: 30px;
+    display: block;
+    margin-bottom: -10px;
+}
+
+.pagina-wel .conteudo-wel h2 {
+    font-family: 'Crimson Text', serif;
+    font-size: 80px;
+    font-weight: normal;
+    line-height: 0.95;
+    color: #161B22;
+    margin-bottom: 10px;
+}
+
+.pagina-wel .conteudo-wel p {
+    font-family: 'Crimson Text', serif;
+    font-size: 26px;
+    color: #161B22;
+    margin-bottom: 35px;
+}
+
+.pagina-wel .botoes-wel {
+    display: flex;
+    gap: 15px;
+}
+
+.pagina-wel .btn-criar-wel {
+    background-color: #C85A32;
+    color: #F0F6FC;
+    padding: 14px 28px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.pagina-wel .btn-saber-wel {
+    background-color: #1E232A;
+    color: #F0F6FC;
+    padding: 14px 28px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.pagina-wel .img-capsula {
+    position: absolute;
+    left: 35%;                 
+    bottom: -550px;            
+    height: 200vh;             
+    width: auto;
+}
+
+/* ============================
+   TELA 2: LOGIN
+   ============================ */
+.pagina-login {
+    overflow: hidden;
+}
+
+.pagina-login .header {
+    width: 100%;
+    height: 70px;
+    background-color: #C85A32;
+    padding-left: 40px;
+    display: flex;
+    align-items: center;
+}
+
+.pagina-login .header h1 {
+    color: #F0F6FC;
+    font-family: 'Crimson Text', serif;
+    font-size: 40px;
+    font-weight: normal;
+}
+
+.pagina-login .container {
+    position: relative;
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding-right: 10%;
+}
+
+.pagina-login .ampulheta {
+    position: absolute;
+    left: 0px;
+    bottom: 0;
+    height: 120%;
+}
+
+.pagina-login .conteudo {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.pagina-login .texto h2 {
+    font-family: 'Crimson Text', serif;
+    font-size: 75px;
+    font-weight: normal;
+    text-align: right;
+    line-height: 0.9;
+}
+
+.pagina-login .texto p {
+    font-family: 'Crimson Text', serif;
+    font-size: 28px;
+}
+
+.pagina-login .card-amarelo {
+    background-color: #E5A93C;
+    padding: 40px 30px;
+    border-radius: 35px;
+    width: 360px;
+    display: flex;
+    flex-direction: column;
+}
+
+.pagina-login .card-amarelo input {
+    width: 100%;
+    height: 50px;
+    border: none;
+    border-radius: 25px;
+    padding: 0 20px;
+    margin-bottom: 20px;
+    font-size: 16px;
+    outline: none;
+}
+
+.pagina-login .card-amarelo a {
+    text-align: right;
+    color: #161B22;
+    font-size: 12px;
+    text-decoration: none;
+    margin-bottom: 20px;
+}
+
+.pagina-login .botoes {
+    display: flex;
+    gap: 15px;
+}
+
+.pagina-login .btn-laranja {
+    flex: 1;
+    height: 45px;
+    background-color: #C85A32;
+    color: #F0F6FC !important;
+    border: none;
+    border-radius: 25px;
+    font-weight: bold;
+    text-decoration: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.pagina-login .btn-ciano {
+    flex: 1;
+    height: 45px;
+    background-color: #38BDF8;
+    color: #F0F6FC;
+    border: none;
+    border-radius: 25px;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.header-home {
+    width: 100%;
+    height: 70px;
+    background-color: #C85A32;
+    padding: 0 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-home h1 {
+    color: #F0F6FC;
+    font-family: 'Crimson Text', serif;
+    font-size: 32px;
+    font-weight: normal;
+}
+
+.header-home .menu {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.header-home .menu a {
+    color: #F0F6FC;
+    text-decoration: none;
+    font-family: 'Crimson Text', serif;
+    font-size: 20px;
+}
+
+.header-home .menu a.ativo {
+    font-weight: bold;
+}
+
+.header-home .foto-perfil {
+    width: 35px;
+    height: 35px;
+    background-color: #D9D9D9;
+    border-radius: 50%;
+}
+
+.card-capsula-catalogo,
+.card-capsula-home {
+    background-color: #38BDF8;
+    color: #F0F6FC;
+    border-radius: 0 35px 35px 0;
+    padding: 15px 25px 15px 110px;
+    position: relative;
+    height: 150px;
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.card-capsula-catalogo img,
+.card-capsula-home img {
+    height: 190px;
+    position: absolute;
+    left: -20px;
+    bottom: -10px;
+    object-fit: contain;
+    z-index: 2;
+}
+
+.conteudo-card,
+.card-capsula-home .detalhes {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.conteudo-card h3,
+.card-capsula-home h3 {
+    font-size: 28px;
+    font-weight: normal;
+    margin-bottom: 5px;
+}
+
+.info-data,
+.card-capsula-home .local-data {
+    display: flex;
+    gap: 20px;
+    font-size: 15px;
+    margin-bottom: 10px;
+    align-items: center;
+}
+
+.tempo-restante {
+    margin-left: auto;
+    opacity: 0.85;
+}
+
+.btn-status {
+    width: 100%;
+    height: 38px;
+    border: none;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #F0F6FC;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+}
+
+.btn-abrir {
+    background-color: #C85A32;
+}
+
+.btn-fechada {
+    background-color: #33383F;
+}
+
+/* =================
+   TELA 3: HOME
+   ================= */
+.pagina-home {
+    overflow-y: auto;
+}
+
+.pagina-home .container-home {
+    padding: 30px 50px;
+}
+
+.pagina-home h2 {
+    font-family: 'Crimson Text', serif;
+    font-size: 32px;
+    font-weight: normal;
+    color: #161B22;
+    margin-bottom: 20px;
+}
+
+.pagina-home .painel-estatisticas {
+    display: flex;
+    gap: 25px;
+    margin-bottom: 35px;
+}
+
+.pagina-home .coluna-esquerda {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.pagina-home .card-amarelo-pequeno,
+.pagina-home .card-azul-pequeno {
+    color: #F0F6FC;
+    padding: 15px 25px;
+    border-radius: 35px;
+    width: 290px;
+    height: 110px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.pagina-home .card-amarelo-pequeno { background-color: #E5A93C; }
+.pagina-home .card-azul-pequeno { background-color: #38BDF8; }
+
+.pagina-home .card-amarelo-pequeno span,
+.pagina-home .card-azul-pequeno span {
+    font-family: 'Crimson Text', serif;
+    font-size: 28px;
+    font-weight: normal;
+    line-height: 1.05;
+}
+
+.pagina-home .card-amarelo-pequeno strong,
+.pagina-home .card-azul-pequeno strong {
+    font-family: 'Crimson Text', serif;
+    font-size: 55px;
+    font-weight: normal;
+}
+
+.pagina-home .card-amarelo-grande {
+    background-color: #E5A93C;
+    color: #F0F6FC;
+    padding: 30px 40px;
+    border-radius: 35px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.pagina-home .info-ultima-criacao {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.pagina-home .info-ultima-criacao span {
+    font-family: 'Crimson Text', serif;
+    font-size: 32px;
+    font-weight: normal;
+    line-height: 1.05;
+}
+
+.pagina-home .info-ultima-criacao strong {
+    font-family: 'Crimson Text', serif;
+    font-size: 65px;
+    font-weight: normal;
+    letter-spacing: -1px;
+}
+
+.pagina-home .btn-criar {
+    background-color: #C85A32;
+    color: #F0F6FC;
+    text-decoration: none;
+    height: 48px;
+    border-radius: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'DM Sans', sans-serif;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.pagina-home .topo-capsulas {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.pagina-home .link-ver-mais {
+    font-family: 'Crimson Text', serif;
+    font-size: 26px;
+    color: #161B22;
+    text-decoration: none;
+}
+
+.pagina-home .lista-capsulas-horizontal {
+    display: flex;
+    gap: 35px;
+    overflow-x: auto;
+    padding-top: 15px;
+    padding-bottom: 20px;
+    padding-left: 20px;
+}
+
+.pagina-home .card-capsula-home {
+    background-color: #38BDF8;
+    color: #F0F6FC;
+    border-radius: 0 40px 40px 0;
+    padding: 20px 25px 20px 110px;
+    width: 400px;
+    height: 145px;
+    flex-shrink: 0;
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.pagina-home .card-capsula-home img {
+    height: 185px;
+    position: absolute;
+    left: -15px;
+    bottom: -10px;
+    object-fit: contain;
+    z-index: 2;
+}
+
+.pagina-home .card-capsula-home .detalhes {
+    width: 100%;
+}
+
+.pagina-home .card-capsula-home h3 {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 32px;
+    font-weight: normal;
+    margin-bottom: 8px;
+}
+
+.pagina-home .card-capsula-home .local-data {
+    display: flex;
+    gap: 25px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+.pagina-home .card-capsula-home .status-texto {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+    display: block;
+}
+
+/* ============================
+   TELA 4: CATÁLOGO
+   ============================ */
+.pagina-catalogo {
+    overflow-y: auto;
+    background-color: #F0F6FC;
+}
+
+.container-catalogo {
+    padding: 30px 60px;
+}
+
+.topo-catalogo {
+    max-width: 1100px;
+    margin: 0 auto 30px auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.topo-catalogo h2 {
+    font-family: 'Crimson Text', serif;
+    font-size: 36px;
+    font-weight: normal;
+    color: #161B22;
+}
+
+.link-voltar {
+    font-family: 'Crimson Text', serif;
+    font-size: 28px;
+    color: #161B22;
+    text-decoration: none;
+}
+
+.grid-catalogo {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 35px 60px;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding-left: 20px;
+}
+
+.card-capsula-catalogo {
+    background-color: #38BDF8;
+    color: #F0F6FC;
+    border-radius: 0 45px 45px 0;
+    padding: 18px 25px 18px 115px;
+    position: relative;
+    height: 155px;
+    display: flex;
+    align-items: center;
+}
+
+.card-capsula-catalogo img {
+    height: 195px;
+    position: absolute;
+    left: -20px;
+    top: 50%;
+    transform: translateY(-50%);
+    object-fit: contain;
+    z-index: 2;
+}
+
+.conteudo-card {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+}
+
+.conteudo-card h3 {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 36px;
+    font-weight: 400;
+    line-height: 1;
+    margin-bottom: 4px;
+    color: #FFFFFF;
+}
+
+.info-data {
+    display: flex;
+    gap: 15px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 16px;
+    margin-bottom: 10px;
+    align-items: center;
+    color: #FFFFFF;
+}
+
+.tempo-restante {
+    margin-left: auto;
+    font-size: 16px;
+    opacity: 0.9;
+}
+
+.btn-status {
+    width: 100%;
+    height: 40px;
+    border: none;
+    border-radius: 20px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 15px;
+    font-weight: bold;
+    color: #F0F6FC;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+}
+
+.btn-abrir {
+    background-color: #C85A32;
+}
+
+.btn-fechada {
+    background-color: #363B42;
+}
